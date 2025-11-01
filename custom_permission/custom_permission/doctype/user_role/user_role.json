@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:user_role",
+ "creation": "2024-11-25 15:41:03.198951",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user_role",
+  "field_permissions"
+ ],
+ "fields": [
+  {
+   "fieldname": "user_role",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "User Role",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "field_permissions",
+   "fieldtype": "Table",
+   "label": "Field Permissions",
+   "options": "Field Permission Rule"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-25 15:49:01.682152",
+ "modified_by": "Administrator",
+ "module": "Custom Permission",
+ "name": "User Role",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
